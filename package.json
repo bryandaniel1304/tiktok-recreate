@@ -1,0 +1,35 @@
+{
+  "name": "tiktok-recreate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TikTok / ARUS — a feed that flows with you. Editorial, transparent, growth-minded recreation of TikTok. Concept demo, not affiliated with TikTok/ByteDance.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run lint && npm run typecheck && npm run build"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "lucide-react": "^1.83.0",
+    "motion": "15.0.3",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "^6.0.1",
+    "@fontsource-variable/unbounded": "^6.0.1",
+    "@fontsource/instrument-serif": "^6.0.0",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "typescript": "^5"
+  }
+}

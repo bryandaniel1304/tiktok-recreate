@@ -1,0 +1,1586 @@
+{
+  "appName": "TikTok Clone",
+  "currentUserId": "kiranaputri",
+  "categories": [
+    "Semua",
+    "Alam",
+    "Travel",
+    "Kuliner",
+    "Kota",
+    "Fesyen",
+    "Interior",
+    "Seni",
+    "Lifestyle"
+  ],
+  "users": [
+    {
+      "id": "kiranaputri",
+      "username": "kiranaputri",
+      "name": "Kirana Putri",
+      "avatar": "/images/avatars/kirana.jpg",
+      "verified": true,
+      "bio": "Visual storyteller di Jakarta\nKopi, kamera, dan perjalanan kecil ☕️📷",
+      "followers": 128000,
+      "following": 482,
+      "likes": 2400000,
+      "category": "Lifestyle"
+    },
+    {
+      "id": "alesha.wijaya",
+      "username": "alesha.wijaya",
+      "name": "Alesha Wijaya",
+      "avatar": "/images/avatars/alesha.jpg",
+      "verified": true,
+      "bio": "Fashion & lifestyle · Jakarta\nBekerja dengan warna-warna hangat 🤎",
+      "followers": 482000,
+      "following": 310,
+      "likes": 8600000,
+      "category": "Fesyen"
+    },
+    {
+      "id": "dimaspratama",
+      "username": "dimaspratama",
+      "name": "Dimas Pratama",
+      "avatar": "/images/avatars/dimas.jpg",
+      "verified": true,
+      "bio": "Fotografer lanskap & perjalanan\nMerekam Indonesia dari ketinggian",
+      "followers": 356000,
+      "following": 198,
+      "likes": 5200000,
+      "category": "Travel"
+    },
+    {
+      "id": "bimapradana",
+      "username": "bimapradana",
+      "name": "Bima Pradana",
+      "avatar": "/images/avatars/bima.jpg",
+      "verified": false,
+      "bio": "Barista & penjelajah rasa\nSeduhan pelan, cerita panjang ☕️",
+      "followers": 89400,
+      "following": 412,
+      "likes": 980000,
+      "category": "Kuliner"
+    },
+    {
+      "id": "nadialarasati",
+      "username": "nadialarasati",
+      "name": "Nadia Larasati",
+      "avatar": "/images/avatars/nadia.jpg",
+      "verified": true,
+      "bio": "Interior styling & slow living\nRumah kecil, hati tenang",
+      "followers": 210000,
+      "following": 287,
+      "likes": 3100000,
+      "category": "Interior"
+    },
+    {
+      "id": "salsamaharani",
+      "username": "salsamaharani",
+      "name": "Salsa Maharani",
+      "avatar": "/images/avatars/salsa.jpg",
+      "verified": false,
+      "bio": "Resep rumahan, porsi jujur 🍳",
+      "followers": 145000,
+      "following": 530,
+      "likes": 1800000,
+      "category": "Kuliner"
+    },
+    {
+      "id": "rakadwi",
+      "username": "rakadwi",
+      "name": "Raka Dwi",
+      "avatar": "/images/avatars/raka.jpg",
+      "verified": false,
+      "bio": "Arsitektur & kota\nGaris, cahaya, dan beton",
+      "followers": 67800,
+      "following": 344,
+      "likes": 720000,
+      "category": "Kota"
+    },
+    {
+      "id": "yogapamungkas",
+      "username": "yogapamungkas",
+      "name": "Yoga Pamungkas",
+      "avatar": "/images/avatars/yoga.jpg",
+      "verified": false,
+      "bio": "Lari pagi, kopi sore\n42.195 km, pelan-pelan",
+      "followers": 45200,
+      "following": 512,
+      "likes": 410000,
+      "category": "Lifestyle"
+    },
+    {
+      "id": "tariandini",
+      "username": "tariandini",
+      "name": "Tari Andini",
+      "avatar": "/images/avatars/tari.jpg",
+      "verified": true,
+      "bio": "Pelukis & pembuat warna\nKomisi lukisan: DM",
+      "followers": 173000,
+      "following": 601,
+      "likes": 2600000,
+      "category": "Seni"
+    },
+    {
+      "id": "galihnugroho",
+      "username": "galihnugroho",
+      "name": "Galih Nugroho",
+      "avatar": "/images/avatars/galih.jpg",
+      "verified": true,
+      "bio": "Surfer & pembuat film laut\nOmbak selalu benar",
+      "followers": 298000,
+      "following": 240,
+      "likes": 4900000,
+      "category": "Travel"
+    },
+    {
+      "id": "melatipuspita",
+      "username": "melatipuspita",
+      "name": "Melati Puspita",
+      "avatar": "/images/avatars/melati.jpg",
+      "verified": false,
+      "bio": "Florist · Kebayoran\nMerangkai bunga, merangkai hari",
+      "followers": 121000,
+      "following": 478,
+      "likes": 1400000,
+      "category": "Alam"
+    },
+    {
+      "id": "aryawibawa",
+      "username": "aryawibawa",
+      "name": "Arya Wibawa",
+      "avatar": "/images/avatars/arya.jpg",
+      "verified": false,
+      "bio": "Product designer · baru pindah ke sini\nCari teman ngopi dan pameran",
+      "followers": 1240,
+      "following": 85,
+      "likes": 8600,
+      "category": "Seni"
+    }
+  ],
+  "sounds": [
+    {
+      "id": "s_ombak",
+      "title": "Ombak Tenang",
+      "artist": "Galih Nugroho",
+      "cover": "/images/posters/v12.jpg"
+    },
+    {
+      "id": "s_senja",
+      "title": "Senja di Jakarta",
+      "artist": "Kirana Putri",
+      "cover": "/images/posters/v15.jpg"
+    },
+    {
+      "id": "s_kopi",
+      "title": "Kopi Pagi",
+      "artist": "Bima Pradana",
+      "cover": "/images/posters/v17.jpg"
+    },
+    {
+      "id": "s_kota",
+      "title": "Langkah Kota",
+      "artist": "Raka Dwi",
+      "cover": "/images/posters/v13.jpg"
+    },
+    {
+      "id": "s_mekar",
+      "title": "Mekar",
+      "artist": "Melati Puspita",
+      "cover": "/images/posters/v5.jpg"
+    },
+    {
+      "id": "s_rasa",
+      "title": "Rasa Rumahan",
+      "artist": "Salsa Maharani",
+      "cover": "/images/posters/v8.jpg"
+    },
+    {
+      "id": "s_sorot",
+      "title": "Sorot Studio",
+      "artist": "Tari Andini",
+      "cover": "/images/posters/v16.jpg"
+    },
+    {
+      "id": "s_gaya",
+      "title": "Gaya Bebas",
+      "artist": "Alesha Wijaya",
+      "cover": "/images/posters/v6.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "userId": "galihnugroho",
+      "src": "/videos/v1.mp4",
+      "poster": "/images/posters/v1.jpg",
+      "caption": "Ombak pagi nggak pernah bohong. Pelan-pelan aja, kayak air yang nyari jalan sendiri 🌊",
+      "hashtags": [
+        "#ombak",
+        "#surf",
+        "#pantai",
+        "#slowliving"
+      ],
+      "soundId": "s_ombak",
+      "location": "Pantai Balangan, Bali",
+      "category": "Alam",
+      "likes": 48200,
+      "shares": 1240,
+      "time": "2 j",
+      "createdAt": "2026-12-29T03:00:00.000Z"
+    },
+    {
+      "id": "v2",
+      "userId": "dimaspratama",
+      "src": "/videos/v2.mp4",
+      "poster": "/images/posters/v2.jpg",
+      "caption": "Ketemu air terjun tersembunyi tanpa satu pun sinyal. Worth it banget jalannya 🍃",
+      "hashtags": [
+        "#airterjun",
+        "#hiddengem",
+        "#traveling",
+        "#alam"
+      ],
+      "soundId": "s_ombak",
+      "location": "Sukabumi, Jawa Barat",
+      "category": "Travel",
+      "likes": 128400,
+      "shares": 3200,
+      "time": "4 j",
+      "createdAt": "2026-12-29T01:00:00.000Z"
+    },
+    {
+      "id": "v3",
+      "userId": "rakadwi",
+      "src": "/videos/v3.mp4",
+      "poster": "/images/posters/v3.jpg",
+      "caption": "Hujan di kota itu gratis, tapi bikin rindu bayar mahal 🌧️✨",
+      "hashtags": [
+        "#hujan",
+        "#kota",
+        "#nightphotography",
+        "#jakarta"
+      ],
+      "soundId": "s_kota",
+      "location": "SCBD, Jakarta",
+      "category": "Kota",
+      "likes": 86300,
+      "shares": 2100,
+      "time": "6 j",
+      "createdAt": "2026-12-28T23:00:00.000Z"
+    },
+    {
+      "id": "v4",
+      "userId": "bimapradana",
+      "src": "/videos/v4.mp4",
+      "poster": "/images/posters/v4.jpg",
+      "caption": "Rahasia es kopi susu gula aren: sabar sama gula arennya ☕️",
+      "hashtags": [
+        "#kopi",
+        "#barista",
+        "#resepkopi",
+        "#coffee"
+      ],
+      "soundId": "s_kopi",
+      "location": "Kemang, Jakarta",
+      "category": "Kuliner",
+      "likes": 59200,
+      "shares": 980,
+      "time": "9 j",
+      "createdAt": "2026-12-28T21:00:00.000Z"
+    },
+    {
+      "id": "v5",
+      "userId": "melatipuspita",
+      "src": "/videos/v5.mp4",
+      "poster": "/images/posters/v5.jpg",
+      "caption": "Bunga pink lagi banyak yang mekar. Harga per tangkai lagi ramah buat bucket kecil 💐",
+      "hashtags": [
+        "#florist",
+        "#bunga",
+        "#bucket",
+        "#buketbunga"
+      ],
+      "soundId": "s_mekar",
+      "location": "Kebayoran, Jakarta",
+      "category": "Alam",
+      "likes": 27400,
+      "shares": 410,
+      "time": "12 j",
+      "createdAt": "2026-12-28T19:00:00.000Z"
+    },
+    {
+      "id": "v6",
+      "userId": "alesha.wijaya",
+      "src": "/videos/v6.mp4",
+      "poster": "/images/posters/v6.jpg",
+      "caption": "Dress code: senja. Lokasi: gratis. Mood: mahal ✨",
+      "hashtags": [
+        "#ootd",
+        "#senja",
+        "#beachvibes",
+        "#fashion"
+      ],
+      "soundId": "s_gaya",
+      "location": "Pantai Kuta, Bali",
+      "category": "Fesyen",
+      "likes": 215600,
+      "shares": 8400,
+      "time": "15 j",
+      "createdAt": "2026-12-28T17:00:00.000Z"
+    },
+    {
+      "id": "v7",
+      "userId": "galihnugroho",
+      "src": "/videos/v7.mp4",
+      "poster": "/images/posters/v7.jpg",
+      "caption": "Jam 5 sore, langit gratis lagi bagus-bagusnya 🌅",
+      "hashtags": [
+        "#sunset",
+        "#pantai",
+        "#travel"
+      ],
+      "soundId": "s_ombak",
+      "location": "Uluwatu, Bali",
+      "category": "Travel",
+      "likes": 94300,
+      "shares": 1900,
+      "time": "18 j",
+      "createdAt": "2026-12-28T15:00:00.000Z"
+    },
+    {
+      "id": "v8",
+      "userId": "salsamaharani",
+      "src": "/videos/v8.mp4",
+      "poster": "/images/posters/v8.jpg",
+      "caption": "Bowl pelangi 10 menit: quinoa, edamame, jagung bakar, tomat. Gampang, murah, kenyang 🥗",
+      "hashtags": [
+        "#masakansimple",
+        "#healthyfood",
+        "#resepmudah",
+        "#kuliner"
+      ],
+      "soundId": "s_rasa",
+      "location": "Dapur Salsa",
+      "category": "Kuliner",
+      "likes": 66800,
+      "shares": 1500,
+      "time": "21 j",
+      "createdAt": "2026-12-28T13:00:00.000Z"
+    },
+    {
+      "id": "v9",
+      "userId": "yogapamungkas",
+      "src": "/videos/v9.mp4",
+      "poster": "/images/posters/v9.jpg",
+      "caption": "Lari pagi 5K dulu, baru ngopi. Konsisten itu bukan bakat, tapi kebiasaan 🏃",
+      "hashtags": [
+        "#running",
+        "#pagi",
+        "#selfcare"
+      ],
+      "soundId": "s_sorot",
+      "location": "Senayan, Jakarta",
+      "category": "Lifestyle",
+      "likes": 18900,
+      "shares": 220,
+      "time": "1 hr",
+      "createdAt": "2026-12-28T11:00:00.000Z"
+    },
+    {
+      "id": "v10",
+      "userId": "alesha.wijaya",
+      "src": "/videos/v10.mp4",
+      "poster": "/images/posters/v10.jpg",
+      "caption": "Layer tipis buat cuaca Jakarta yang nggak bisa ditebak 🧥",
+      "hashtags": [
+        "#ootd",
+        "#streetstyle",
+        "#earthtone",
+        "#fashion"
+      ],
+      "soundId": "s_gaya",
+      "location": "Senopati, Jakarta",
+      "category": "Fesyen",
+      "likes": 132500,
+      "shares": 3300,
+      "time": "1 hr",
+      "createdAt": "2026-12-28T09:00:00.000Z"
+    },
+    {
+      "id": "v11",
+      "userId": "melatipuspita",
+      "src": "/videos/v11.mp4",
+      "poster": "/images/posters/v11.jpg",
+      "caption": "Pohon kuning di ujung jalan. Kadang yang bikin hari cerah itu sesederhana ini 🌼",
+      "hashtags": [
+        "#bunga",
+        "#kuning",
+        "#pagi",
+        "#florist"
+      ],
+      "soundId": "s_mekar",
+      "location": "Bandung",
+      "category": "Alam",
+      "likes": 22100,
+      "shares": 310,
+      "time": "2 hr",
+      "createdAt": "2026-12-28T07:00:00.000Z"
+    },
+    {
+      "id": "v12",
+      "userId": "dimaspratama",
+      "src": "/videos/v12.mp4",
+      "poster": "/images/posters/v12.jpg",
+      "caption": "Dari atas kelihatan: laut kita memang juara. Jangan lupa bawa pulang sampahmu ya 🌊",
+      "hashtags": [
+        "#drone",
+        "#pantai",
+        "#indonesia",
+        "#travel"
+      ],
+      "soundId": "s_ombak",
+      "location": "Nusa Penida, Bali",
+      "category": "Travel",
+      "likes": 301700,
+      "shares": 12100,
+      "time": "2 hr",
+      "createdAt": "2026-12-28T05:00:00.000Z"
+    },
+    {
+      "id": "v13",
+      "userId": "rakadwi",
+      "src": "/videos/v13.mp4",
+      "poster": "/images/posters/v13.jpg",
+      "caption": "Lampu kota dari kaca jendela. Kadang butuh jauh dikit buat lihat rumah sendiri 🏙️",
+      "hashtags": [
+        "#citylights",
+        "#jakarta",
+        "#malam",
+        "#arsitektur"
+      ],
+      "soundId": "s_kota",
+      "location": "Kuningan, Jakarta",
+      "category": "Kota",
+      "likes": 44500,
+      "shares": 620,
+      "time": "3 hr",
+      "createdAt": "2026-12-28T03:00:00.000Z"
+    },
+    {
+      "id": "v14",
+      "userId": "nadialarasati",
+      "src": "/videos/v14.mp4",
+      "poster": "/images/posters/v14.jpg",
+      "caption": "Sudut favorit: sofa linen, lampu hangat, satu buku yang belum selesai dibaca 📖",
+      "hashtags": [
+        "#interiordesign",
+        "#rumah",
+        "#slowliving",
+        "#homestyling"
+      ],
+      "soundId": "s_senja",
+      "location": "Bintaro, Tangsel",
+      "category": "Interior",
+      "likes": 78400,
+      "shares": 2600,
+      "time": "3 hr",
+      "createdAt": "2026-12-28T01:00:00.000Z"
+    },
+    {
+      "id": "v15",
+      "userId": "dimaspratama",
+      "src": "/videos/v15.mp4",
+      "poster": "/images/posters/v15.jpg",
+      "caption": "Golden hour cuma 20 menit, tapi cukup buat bikin seluruh hari terasa penuh 🏔️",
+      "hashtags": [
+        "#goldenhour",
+        "#bukit",
+        "#sunrise",
+        "#alam"
+      ],
+      "soundId": "s_senja",
+      "location": "Dieng, Wonosobo",
+      "category": "Alam",
+      "likes": 57600,
+      "shares": 1100,
+      "time": "4 hr",
+      "createdAt": "2026-12-27T23:00:00.000Z"
+    },
+    {
+      "id": "v16",
+      "userId": "tariandini",
+      "src": "/videos/v16.mp4",
+      "poster": "/images/posters/v16.jpg",
+      "caption": "Proses lukisan 'Hujan di Jendela': dari sketsa arang sampai lapisan cat terakhir 🎨",
+      "hashtags": [
+        "#lukisan",
+        "#seni",
+        "#artprocess",
+        "#painting"
+      ],
+      "soundId": "s_sorot",
+      "location": "Studio Tari, Bandung",
+      "category": "Seni",
+      "likes": 33600,
+      "shares": 720,
+      "time": "5 hr",
+      "createdAt": "2026-12-27T21:00:00.000Z"
+    },
+    {
+      "id": "v17",
+      "userId": "bimapradana",
+      "src": "/videos/v17.mp4",
+      "poster": "/images/posters/v17.jpg",
+      "caption": "Latte art gagal? Tetep diminum, tetep enak. Namanya juga belajar ☕️",
+      "hashtags": [
+        "#latteart",
+        "#barista",
+        "#kopi",
+        "#belajarterus"
+      ],
+      "soundId": "s_kopi",
+      "location": "Kemang, Jakarta",
+      "category": "Kuliner",
+      "likes": 41200,
+      "shares": 540,
+      "time": "5 hr",
+      "createdAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "v18",
+      "userId": "nadialarasati",
+      "src": "/videos/v18.mp4",
+      "poster": "/images/posters/v18.jpg",
+      "caption": "Langit biru tanpa awan. Jangan lupa lihat ke atas hari ini 🌤️",
+      "hashtags": [
+        "#langit",
+        "#daun",
+        "#pagi",
+        "#slowliving"
+      ],
+      "soundId": "s_mekar",
+      "location": "BSD, Tangsel",
+      "category": "Alam",
+      "likes": 15800,
+      "shares": 180,
+      "time": "6 hr",
+      "createdAt": "2026-12-27T17:00:00.000Z"
+    },
+    {
+      "id": "v19",
+      "userId": "kiranaputri",
+      "src": "/videos/v19.mp4",
+      "poster": "/images/posters/v19.jpg",
+      "caption": "Si Oren lagi patroli sore. Dia yang paling konsisten ngajak santai 🐈",
+      "hashtags": [
+        "#cat",
+        "#kucing",
+        "#siorang",
+        "#slowafternoon"
+      ],
+      "soundId": "s_senja",
+      "location": "Kemang, Jakarta",
+      "category": "Lifestyle",
+      "likes": 69100,
+      "shares": 1300,
+      "time": "7 hr",
+      "createdAt": "2026-12-27T15:00:00.000Z"
+    },
+    {
+      "id": "v20",
+      "userId": "yogapamungkas",
+      "src": "/videos/v20.mp4",
+      "poster": "/images/posters/v20.jpg",
+      "caption": "Angin sore di lapangan. Kadang istirahat terbaik itu cuma diem dulu 🌾",
+      "hashtags": [
+        "#sore",
+        "#angin",
+        "#pagi",
+        "#mindfulness"
+      ],
+      "soundId": "s_senja",
+      "location": "GBK, Jakarta",
+      "category": "Alam",
+      "likes": 12300,
+      "shares": 120,
+      "time": "8 hr",
+      "createdAt": "2026-12-27T13:00:00.000Z"
+    },
+    {
+      "id": "v21",
+      "userId": "kiranaputri",
+      "src": "/videos/v21.mp4",
+      "poster": "/images/posters/v21.jpg",
+      "caption": "Ritual Minggu pagi: cari meja dekat jendela, pesan latte, biarin waktu jalan pelan ☕️",
+      "hashtags": [
+        "#kopipagi",
+        "#cafehopping",
+        "#jakarta",
+        "#weekend"
+      ],
+      "soundId": "s_kopi",
+      "location": "Cipete, Jakarta",
+      "category": "Kuliner",
+      "likes": 52800,
+      "shares": 940,
+      "time": "10 hr",
+      "createdAt": "2026-12-27T11:00:00.000Z"
+    },
+    {
+      "id": "v22",
+      "userId": "melatipuspita",
+      "src": "/videos/v22.mp4",
+      "poster": "/images/posters/v22.jpg",
+      "caption": "Bucket putih buat orang yang lagi butuh hari yang lebih tenang 🤍",
+      "hashtags": [
+        "#buketbunga",
+        "#florist",
+        "#whites",
+        "#selflove"
+      ],
+      "soundId": "s_mekar",
+      "location": "Kebayoran, Jakarta",
+      "category": "Alam",
+      "likes": 19800,
+      "shares": 260,
+      "time": "13 hr",
+      "createdAt": "2026-12-27T09:00:00.000Z"
+    },
+    {
+      "id": "v23",
+      "userId": "dimaspratama",
+      "src": "/videos/v23.mp4",
+      "poster": "/images/posters/v23.jpg",
+      "caption": "Mangrove dari udara. Paru-paru kota yang sering kita lupa rawat 🌿",
+      "hashtags": [
+        "#mangrove",
+        "#drone",
+        "#alam",
+        "#lestari"
+      ],
+      "soundId": "s_ombak",
+      "location": "Pantai Indah Kapuk, Jakarta",
+      "category": "Travel",
+      "likes": 41200,
+      "shares": 830,
+      "time": "16 hr",
+      "createdAt": "2026-12-27T07:00:00.000Z"
+    },
+    {
+      "id": "v24",
+      "userId": "galihnugroho",
+      "src": "/videos/v24.mp4",
+      "poster": "/images/posters/v24.jpg",
+      "caption": "Ujung dermaga, angin laut, dan nggak ada notifikasi. Surga kecil 🌊",
+      "hashtags": [
+        "#dermaga",
+        "#pantai",
+        "#travel",
+        "#tenang"
+      ],
+      "soundId": "s_ombak",
+      "location": "Tanjung Benoa, Bali",
+      "category": "Travel",
+      "likes": 38900,
+      "shares": 610,
+      "time": "20 hr",
+      "createdAt": "2026-12-27T05:00:00.000Z"
+    },
+    {
+      "id": "v25",
+      "userId": "tariandini",
+      "src": "/videos/v25.mp4",
+      "poster": "/images/posters/v25.jpg",
+      "caption": "Warna pink yang susah dicampur, akhirnya ketemu juga di bunga kecil ini 🌸",
+      "hashtags": [
+        "#warnapink",
+        "#bunga",
+        "#seni",
+        "#colorstudy"
+      ],
+      "soundId": "s_mekar",
+      "location": "Bandung",
+      "category": "Seni",
+      "likes": 14900,
+      "shares": 170,
+      "time": "23 hr",
+      "createdAt": "2026-12-27T03:00:00.000Z"
+    },
+    {
+      "id": "v26",
+      "userId": "kiranaputri",
+      "src": "/videos/v26.mp4",
+      "poster": "/images/posters/v26.jpg",
+      "caption": "Pepohonan di depan rumah lagi rame dibikin angin. Suaranya bikin tidur nyenyak 🍃",
+      "hashtags": [
+        "#pohon",
+        "#angin",
+        "#slowliving",
+        "#jakarta"
+      ],
+      "soundId": "s_sorot",
+      "location": "Kemang, Jakarta",
+      "category": "Alam",
+      "likes": 24600,
+      "shares": 330,
+      "time": "1 hr",
+      "createdAt": "2026-12-27T01:00:00.000Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "c1",
+      "videoId": "v1",
+      "userId": "alesha.wijaya",
+      "text": "Ombaknya bikin tenang banget 😍",
+      "likes": 12,
+      "time": "1 j"
+    },
+    {
+      "id": "c2",
+      "videoId": "v1",
+      "userId": "dimaspratama",
+      "text": "Cahaya paginya juara, pakai ND berapa?",
+      "likes": 4,
+      "time": "2 j"
+    },
+    {
+      "id": "c3",
+      "videoId": "v1",
+      "userId": "melatipuspita",
+      "text": "Auto pengen ke pantai besok 🌊",
+      "likes": 9,
+      "time": "3 j"
+    },
+    {
+      "id": "c4",
+      "videoId": "v2",
+      "userId": "kiranaputri",
+      "text": "Hidden gem-nya di mana nih? Save dulu 🍃",
+      "likes": 124,
+      "time": "3 j"
+    },
+    {
+      "id": "c5",
+      "videoId": "v2",
+      "userId": "alesha.wijaya",
+      "text": "Jalurnya susah nggak, Mas?",
+      "likes": 8,
+      "time": "4 j"
+    },
+    {
+      "id": "c6",
+      "videoId": "v2",
+      "userId": "rakadwi",
+      "text": "Frame-nya rapi banget buat video traveling",
+      "likes": 5,
+      "time": "5 j"
+    },
+    {
+      "id": "c7",
+      "videoId": "v3",
+      "userId": "kiranaputri",
+      "text": "Bokeh hujannya bikin rindu rumah ✨",
+      "likes": 22,
+      "time": "5 j"
+    },
+    {
+      "id": "c8",
+      "videoId": "v3",
+      "userId": "tariandini",
+      "text": "Warnanya dingin tapi hangat di hati",
+      "likes": 14,
+      "time": "6 j"
+    },
+    {
+      "id": "c9",
+      "videoId": "v3",
+      "userId": "dimaspratama",
+      "text": "Lokasinya di jembatan mana tuh?",
+      "likes": 3,
+      "time": "7 j"
+    },
+    {
+      "id": "c10",
+      "videoId": "v4",
+      "userId": "salsamaharani",
+      "text": "Rasio gula arennya boleh dong di-share ☕️",
+      "likes": 17,
+      "time": "8 j"
+    },
+    {
+      "id": "c11",
+      "videoId": "v4",
+      "userId": "kiranaputri",
+      "text": "Pantesan enak, ternyata sabar itu kuncinya 😆",
+      "likes": 26,
+      "time": "9 j"
+    },
+    {
+      "id": "c12",
+      "videoId": "v4",
+      "userId": "alesha.wijaya",
+      "text": "Bikin ngantuk siang-siang",
+      "likes": 6,
+      "time": "10 j"
+    },
+    {
+      "id": "c13",
+      "videoId": "v5",
+      "userId": "nadialarasati",
+      "text": "Bucket pink-nya gemes banget 💐",
+      "likes": 11,
+      "time": "11 j"
+    },
+    {
+      "id": "c14",
+      "videoId": "v5",
+      "userId": "alesha.wijaya",
+      "text": "Cantik! Mau pesan buat anniversary nanti",
+      "likes": 7,
+      "time": "12 j"
+    },
+    {
+      "id": "c15",
+      "videoId": "v6",
+      "userId": "kiranaputri",
+      "text": "Dress code senja, mood mahal. Setuju banget ✨",
+      "likes": 210,
+      "time": "14 j"
+    },
+    {
+      "id": "c16",
+      "videoId": "v6",
+      "userId": "bimapradana",
+      "text": "Background-nya bikin kopi pagi jadi estetik",
+      "likes": 12,
+      "time": "15 j"
+    },
+    {
+      "id": "c17",
+      "videoId": "v6",
+      "userId": "tariandini",
+      "text": "Kayak lukisan hidup",
+      "likes": 19,
+      "time": "16 j"
+    },
+    {
+      "id": "c18",
+      "videoId": "v6",
+      "userId": "galihnugroho",
+      "text": "Pantainya lagi kalem ya Mbak",
+      "likes": 9,
+      "time": "17 j"
+    },
+    {
+      "id": "c19",
+      "videoId": "v7",
+      "userId": "melatipuspita",
+      "text": "Langitnya gradasi sempurna 🌅",
+      "likes": 13,
+      "time": "17 j"
+    },
+    {
+      "id": "c20",
+      "videoId": "v7",
+      "userId": "rakadwi",
+      "text": "Uluwatu emang nggak pernah salah",
+      "likes": 8,
+      "time": "18 j"
+    },
+    {
+      "id": "c21",
+      "videoId": "v8",
+      "userId": "bimapradana",
+      "text": "Ini mah bisa dijual di kafe 😋",
+      "likes": 21,
+      "time": "20 j"
+    },
+    {
+      "id": "c22",
+      "videoId": "v8",
+      "userId": "kiranaputri",
+      "text": "Resep lengkapnya ditunggu!",
+      "likes": 15,
+      "time": "21 j"
+    },
+    {
+      "id": "c23",
+      "videoId": "v8",
+      "userId": "alesha.wijaya",
+      "text": "Simpel banget, cocok buat meal prep",
+      "likes": 9,
+      "time": "22 j"
+    },
+    {
+      "id": "c24",
+      "videoId": "v9",
+      "userId": "kiranaputri",
+      "text": "Konsisten emang berat, tapi pelan-pelan aja 💪",
+      "likes": 10,
+      "time": "1 hr"
+    },
+    {
+      "id": "c25",
+      "videoId": "v9",
+      "userId": "salsamaharani",
+      "text": "Abis lari makan apa tuh?",
+      "likes": 4,
+      "time": "1 hr"
+    },
+    {
+      "id": "c26",
+      "videoId": "v10",
+      "userId": "nadialarasati",
+      "text": "Layer-nya rapi, warnanya earth tone banget 🤎",
+      "likes": 18,
+      "time": "1 hr"
+    },
+    {
+      "id": "c27",
+      "videoId": "v10",
+      "userId": "kiranaputri",
+      "text": "Beli di mana tuh jaketnya?",
+      "likes": 9,
+      "time": "1 hr"
+    },
+    {
+      "id": "c28",
+      "videoId": "v10",
+      "userId": "tariandini",
+      "text": "Sky-nya bikin makin standout",
+      "likes": 5,
+      "time": "1 hr"
+    },
+    {
+      "id": "c29",
+      "videoId": "v11",
+      "userId": "alesha.wijaya",
+      "text": "Bikin pengen jalan-jalan sore 🌼",
+      "likes": 12,
+      "time": "2 hr"
+    },
+    {
+      "id": "c30",
+      "videoId": "v11",
+      "userId": "kiranaputri",
+      "text": "Sederhana tapi bikin senyum",
+      "likes": 7,
+      "time": "2 hr"
+    },
+    {
+      "id": "c31",
+      "videoId": "v12",
+      "userId": "galihnugroho",
+      "text": "Drone-nya mulus banget, angkat berapa?",
+      "likes": 140,
+      "time": "2 hr"
+    },
+    {
+      "id": "c32",
+      "videoId": "v12",
+      "userId": "kiranaputri",
+      "text": "Pesannya dapet banget: bawa pulang sampahmu 🌊",
+      "likes": 199,
+      "time": "2 hr"
+    },
+    {
+      "id": "c33",
+      "videoId": "v12",
+      "userId": "alesha.wijaya",
+      "text": "Nusa Penida selalu juara",
+      "likes": 16,
+      "time": "2 hr"
+    },
+    {
+      "id": "c34",
+      "videoId": "v12",
+      "userId": "salsamaharani",
+      "text": "Jadi pengen liburan 😭",
+      "likes": 11,
+      "time": "2 hr"
+    },
+    {
+      "id": "c35",
+      "videoId": "v13",
+      "userId": "nadialarasati",
+      "text": "Lampu kuningnya bikin hangat 🏙️",
+      "likes": 9,
+      "time": "3 hr"
+    },
+    {
+      "id": "c36",
+      "videoId": "v13",
+      "userId": "dimaspratama",
+      "text": "Napas kota di malam hari",
+      "likes": 6,
+      "time": "3 hr"
+    },
+    {
+      "id": "c37",
+      "videoId": "v14",
+      "userId": "kiranaputri",
+      "text": "Sudutnya bikin betah rebahan seharian 📖",
+      "likes": 24,
+      "time": "3 hr"
+    },
+    {
+      "id": "c38",
+      "videoId": "v14",
+      "userId": "alesha.wijaya",
+      "text": "Lampu lantainya beli di mana ya?",
+      "likes": 13,
+      "time": "3 hr"
+    },
+    {
+      "id": "c39",
+      "videoId": "v14",
+      "userId": "rakadwi",
+      "text": "Komposisi ruangnya rapi banget",
+      "likes": 7,
+      "time": "3 hr"
+    },
+    {
+      "id": "c40",
+      "videoId": "v15",
+      "userId": "melatipuspita",
+      "text": "Golden hour terbaik! Dieng emang beda 🏔️",
+      "likes": 14,
+      "time": "4 hr"
+    },
+    {
+      "id": "c41",
+      "videoId": "v15",
+      "userId": "kiranaputri",
+      "text": "Fotonya adem banget",
+      "likes": 8,
+      "time": "4 hr"
+    },
+    {
+      "id": "c42",
+      "videoId": "v16",
+      "userId": "kiranaputri",
+      "text": "Prosesnya memuaskan banget dilihat 🎨",
+      "likes": 19,
+      "time": "5 hr"
+    },
+    {
+      "id": "c43",
+      "videoId": "v16",
+      "userId": "alesha.wijaya",
+      "text": "Cat airnya bikin nagih",
+      "likes": 6,
+      "time": "5 hr"
+    },
+    {
+      "id": "c44",
+      "videoId": "v17",
+      "userId": "salsamaharani",
+      "text": "Gagal itu bagian dari belajar latte art ☕️",
+      "likes": 11,
+      "time": "5 hr"
+    },
+    {
+      "id": "c45",
+      "videoId": "v17",
+      "userId": "kiranaputri",
+      "text": "Yang penting rasanya, setuju!",
+      "likes": 9,
+      "time": "6 hr"
+    },
+    {
+      "id": "c46",
+      "videoId": "v18",
+      "userId": "tariandini",
+      "text": "Langitnya bersih banget 🌤️",
+      "likes": 5,
+      "time": "6 hr"
+    },
+    {
+      "id": "c47",
+      "videoId": "v18",
+      "userId": "yogapamungkas",
+      "text": "Jadi inget buat lihat ke atas",
+      "likes": 4,
+      "time": "7 hr"
+    },
+    {
+      "id": "c48",
+      "videoId": "v19",
+      "userId": "alesha.wijaya",
+      "text": "Si Oren gemoy banget! 😻",
+      "likes": 120,
+      "time": "6 hr"
+    },
+    {
+      "id": "c49",
+      "videoId": "v19",
+      "userId": "salsamaharani",
+      "text": "Kucing paling santai di Kemang",
+      "likes": 15,
+      "time": "7 hr"
+    },
+    {
+      "id": "c50",
+      "videoId": "v19",
+      "userId": "dimaspratama",
+      "text": "Pose-nya kayak lagi mikirin utang 😂",
+      "likes": 21,
+      "time": "7 hr"
+    },
+    {
+      "id": "c51",
+      "videoId": "v20",
+      "userId": "kiranaputri",
+      "text": "Setuju, kadang diem dulu itu perlu 🌾",
+      "likes": 12,
+      "time": "8 hr"
+    },
+    {
+      "id": "c52",
+      "videoId": "v20",
+      "userId": "salsamaharani",
+      "text": "Sore-sore gini enaknya ngopi",
+      "likes": 5,
+      "time": "8 hr"
+    },
+    {
+      "id": "c53",
+      "videoId": "v21",
+      "userId": "alesha.wijaya",
+      "text": "Suka banget sama pencahayaannya 😍",
+      "likes": 25,
+      "time": "9 hr"
+    },
+    {
+      "id": "c54",
+      "videoId": "v21",
+      "userId": "bimapradana",
+      "text": "Racun pagi banget ☕️",
+      "likes": 17,
+      "time": "10 hr"
+    },
+    {
+      "id": "c55",
+      "videoId": "v21",
+      "userId": "salsamaharani",
+      "text": "Cafe-nya di Cipete ya? Save dulu",
+      "likes": 9,
+      "time": "10 hr"
+    },
+    {
+      "id": "c56",
+      "videoId": "v21",
+      "userId": "nadialarasati",
+      "text": "Meja dekat jendela emang terbaik",
+      "likes": 8,
+      "time": "11 hr"
+    },
+    {
+      "id": "c57",
+      "videoId": "v22",
+      "userId": "nadialarasati",
+      "text": "Putihnya bikin tenang 🤍",
+      "likes": 7,
+      "time": "12 hr"
+    },
+    {
+      "id": "c58",
+      "videoId": "v22",
+      "userId": "kiranaputri",
+      "text": "Cantik, kalem banget",
+      "likes": 5,
+      "time": "13 hr"
+    },
+    {
+      "id": "c59",
+      "videoId": "v23",
+      "userId": "galihnugroho",
+      "text": "Pesannya kena banget buat kita semua 🌿",
+      "likes": 9,
+      "time": "15 hr"
+    },
+    {
+      "id": "c60",
+      "videoId": "v23",
+      "userId": "kiranaputri",
+      "text": "Keren, jarang lihat mangrove dari atas",
+      "likes": 6,
+      "time": "16 hr"
+    },
+    {
+      "id": "c61",
+      "videoId": "v24",
+      "userId": "dimaspratama",
+      "text": "Tenang banget suasananya 🌊",
+      "likes": 7,
+      "time": "19 hr"
+    },
+    {
+      "id": "c62",
+      "videoId": "v24",
+      "userId": "kiranaputri",
+      "text": "Buat recharge sebentar, worth it",
+      "likes": 4,
+      "time": "20 hr"
+    },
+    {
+      "id": "c63",
+      "videoId": "v25",
+      "userId": "kiranaputri",
+      "text": "Warna pink-nya lembut banget 🌸",
+      "likes": 6,
+      "time": "22 hr"
+    },
+    {
+      "id": "c64",
+      "videoId": "v26",
+      "userId": "melatipuspita",
+      "text": "Suara dedaunan emang paling menenangkan 🍃",
+      "likes": 11,
+      "time": "1 hr"
+    },
+    {
+      "id": "c65",
+      "videoId": "v26",
+      "userId": "alesha.wijaya",
+      "text": "Auto pengen rebahan di rumah",
+      "likes": 5,
+      "time": "1 hr"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "type": "like",
+      "userId": "alesha.wijaya",
+      "videoId": "v21",
+      "text": "menyukai video kamu",
+      "time": "12 mnt",
+      "read": false
+    },
+    {
+      "id": "n2",
+      "type": "comment",
+      "userId": "alesha.wijaya",
+      "videoId": "v21",
+      "text": "mengomentari: “Suka banget sama pencahayaannya 😍”",
+      "time": "14 mnt",
+      "read": false
+    },
+    {
+      "id": "n3",
+      "type": "follow",
+      "userId": "bimapradana",
+      "text": "mulai mengikuti kamu",
+      "time": "38 mnt",
+      "read": false
+    },
+    {
+      "id": "n4",
+      "type": "like",
+      "userId": "dimaspratama",
+      "videoId": "v19",
+      "text": "menyukai video kamu",
+      "time": "1 j",
+      "read": false
+    },
+    {
+      "id": "n5",
+      "type": "comment",
+      "userId": "salsamaharani",
+      "videoId": "v19",
+      "text": "mengomentari: “Si Oren gemoy banget! 😻”",
+      "time": "2 j",
+      "read": false
+    },
+    {
+      "id": "n6",
+      "type": "mention",
+      "userId": "tariandini",
+      "videoId": "v16",
+      "text": "menyebut kamu dalam komentar: “@kiranaputri pasti suka warna ini”",
+      "time": "3 j",
+      "read": false
+    },
+    {
+      "id": "n7",
+      "type": "follow",
+      "userId": "melatipuspita",
+      "text": "mulai mengikuti kamu",
+      "time": "5 j",
+      "read": true
+    },
+    {
+      "id": "n8",
+      "type": "like",
+      "userId": "alesha.wijaya",
+      "videoId": "v26",
+      "text": "menyukai video kamu",
+      "time": "7 j",
+      "read": true
+    },
+    {
+      "id": "n9",
+      "type": "comment",
+      "userId": "bimapradana",
+      "videoId": "v21",
+      "text": "mengomentari: “Racun pagi banget ☕️”",
+      "time": "9 j",
+      "read": true
+    },
+    {
+      "id": "n10",
+      "type": "like",
+      "userId": "rakadwi",
+      "videoId": "v21",
+      "text": "menyukai video kamu",
+      "time": "10 j",
+      "read": true
+    },
+    {
+      "id": "n11",
+      "type": "follow",
+      "userId": "yogapamungkas",
+      "text": "mulai mengikuti kamu",
+      "time": "1 hr",
+      "read": true
+    },
+    {
+      "id": "n12",
+      "type": "like",
+      "userId": "melatipuspita",
+      "videoId": "v19",
+      "text": "menyukai video kamu",
+      "time": "1 hr",
+      "read": true
+    },
+    {
+      "id": "n13",
+      "type": "comment",
+      "userId": "dimaspratama",
+      "videoId": "v26",
+      "text": "mengomentari: “Frame-nya bikin adem 🌿”",
+      "time": "2 hr",
+      "read": true
+    },
+    {
+      "id": "n14",
+      "type": "follow",
+      "userId": "rakadwi",
+      "text": "mulai mengikuti kamu",
+      "time": "3 hr",
+      "read": true
+    }
+  ],
+  "conversations": [
+    {
+      "id": "cv-al",
+      "userId": "alesha.wijaya",
+      "unread": 1,
+      "messages": [
+        {
+          "id": "m1",
+          "from": "them",
+          "text": "Kiran! Jadi ikut acara peluncuran Jumat ini?",
+          "time": "09.12"
+        },
+        {
+          "id": "m2",
+          "from": "me",
+          "text": "Jadi dong! Aku bawa kamera ya 📷",
+          "time": "09.14"
+        },
+        {
+          "id": "m3",
+          "from": "them",
+          "text": "Sip! Nanti aku kirim detail lokasinya",
+          "time": "09.14"
+        },
+        {
+          "id": "m4",
+          "from": "them",
+          "text": "Dress code-nya earth tone gini aja",
+          "time": "09.15",
+          "videoId": "v10"
+        },
+        {
+          "id": "m5",
+          "from": "me",
+          "text": "Suka banget. Aku pakai yang warna cream deh",
+          "time": "09.18"
+        },
+        {
+          "id": "m6",
+          "from": "them",
+          "text": "Cantik! Sampai ketemu Jumat ✨",
+          "time": "09.20"
+        }
+      ]
+    },
+    {
+      "id": "cv-di",
+      "userId": "dimaspratama",
+      "unread": 1,
+      "messages": [
+        {
+          "id": "m7",
+          "from": "me",
+          "text": "Dim, video drone Nusa Penida-nya keren banget!",
+          "time": "08.40"
+        },
+        {
+          "id": "m8",
+          "from": "them",
+          "text": "Makasih Kir! Aku baru upload juga yang hidden gem",
+          "time": "08.42",
+          "videoId": "v2"
+        },
+        {
+          "id": "m9",
+          "from": "them",
+          "text": "Btw besok mau ke Dieng, doain dapet golden hour ya",
+          "time": "08.43"
+        },
+        {
+          "id": "m10",
+          "from": "them",
+          "text": "Nanti aku kirim file RAW-nya buat feed kamu",
+          "time": "08.45"
+        }
+      ]
+    },
+    {
+      "id": "cv-bi",
+      "userId": "bimapradana",
+      "unread": 0,
+      "messages": [
+        {
+          "id": "m11",
+          "from": "them",
+          "text": "Kopi pagi spesial buat kamu udah aku siapin ☕️",
+          "time": "Kemarin"
+        },
+        {
+          "id": "m12",
+          "from": "me",
+          "text": "Wah, ditunggu! Yang gula aren ya",
+          "time": "Kemarin"
+        },
+        {
+          "id": "m13",
+          "from": "them",
+          "text": "Siap, aku viralkan juga resepnya di video baru",
+          "time": "Kemarin",
+          "videoId": "v4"
+        }
+      ]
+    },
+    {
+      "id": "cv-sa",
+      "userId": "salsamaharani",
+      "unread": 1,
+      "messages": [
+        {
+          "id": "m14",
+          "from": "them",
+          "text": "Kir, aku bikin bowl pelangi versi baru, mau lihat?",
+          "time": "07.55",
+          "videoId": "v8"
+        },
+        {
+          "id": "m15",
+          "from": "me",
+          "text": "Mau banget! Sekalian takaran bumbunya ya 😋",
+          "time": "07.56"
+        },
+        {
+          "id": "m16",
+          "from": "them",
+          "text": "Nanti aku bikin versi pedas buat kamu 🌶️",
+          "time": "07.58"
+        }
+      ]
+    },
+    {
+      "id": "cv-ga",
+      "userId": "galihnugroho",
+      "unread": 0,
+      "messages": [
+        {
+          "id": "m17",
+          "from": "me",
+          "text": "Ombak pagi tadi gila sih, Gal!",
+          "time": "06.30"
+        },
+        {
+          "id": "m18",
+          "from": "them",
+          "text": "Kiri kanan bersih, tinggal tunggu swell berikutnya 🌊",
+          "time": "06.32"
+        }
+      ]
+    }
+  ],
+  "initialFollowing": [
+    "alesha.wijaya",
+    "dimaspratama",
+    "bimapradana",
+    "nadialarasati",
+    "salsamaharani",
+    "galihnugroho"
+  ],
+  "initialLiked": [],
+  "initialSaved": [],
+  "trendingSearches": [
+    {
+      "term": "senja",
+      "views": "12,4 jt",
+      "category": "Alam"
+    },
+    {
+      "term": "kopi pagi",
+      "views": "8,1 jt",
+      "category": "Kuliner"
+    },
+    {
+      "term": "hidden gem",
+      "views": "5,7 jt",
+      "category": "Travel"
+    },
+    {
+      "term": "ootd jakarta",
+      "views": "4,2 jt",
+      "category": "Fesyen"
+    },
+    {
+      "term": "resep simple",
+      "views": "3,9 jt",
+      "category": "Kuliner"
+    },
+    {
+      "term": "pantai bali",
+      "views": "3,1 jt",
+      "category": "Travel"
+    },
+    {
+      "term": "lukisan",
+      "views": "1,8 jt",
+      "category": "Seni"
+    },
+    {
+      "term": "slowliving",
+      "views": "1,2 jt",
+      "category": "Interior"
+    }
+  ],
+  "autoReplies": [
+    "Wih keren banget! 😍",
+    "Siap, nanti aku cek ya ✨",
+    "Haha setuju! 😂",
+    "Mantap, makasih udah share 🙌",
+    "Boleh banget, aku catat dulu 📝",
+    "Keren! Nanti kita ngobrol lagi ya"
+  ]
+}

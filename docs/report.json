@@ -1,0 +1,281 @@
+{
+  "suite": "ARUS — TikTok Recreate UI suite",
+  "runAt": "2026-12-29T07:30:19.071Z",
+  "baseUrl": "http://localhost:3500",
+  "browser": "Google Chrome (headed, Playwright)",
+  "total": 51,
+  "passed": 51,
+  "failed": 0,
+  "consoleIssues": [],
+  "groups": [
+    "Onboarding & first-run personalisation",
+    "Ruang Tonton — real video playback & controls",
+    "Transparent algorithm — modes, tabs, interests & Why panel",
+    "Comments, bookmark & share sheet",
+    "Healthy pause — Jeda Sebentar after 6 videos",
+    "Jelajah — search, filters, hashtags & opening a video",
+    "Kreator — directory, creator sheet & following",
+    "Tantangan & Create Studio — demo clip + real device upload",
+    "Pertumbuhan — referral, calculator, data export & reset",
+    "Session console health (desktop)",
+    "Share landing (/v/v1), deep link and referral link",
+    "Mobile 390×844 — responsive layout & touch playback"
+  ],
+  "checks": [
+    {
+      "group": "Onboarding & first-run personalisation",
+      "name": "preloader shows on first visit, then onboarding dialog opens",
+      "ok": true
+    },
+    {
+      "group": "Onboarding & first-run personalisation",
+      "name": "onboarding is a 3-step wizard: pick interests → pick mode → summary",
+      "ok": true
+    },
+    {
+      "group": "Onboarding & first-run personalisation",
+      "name": "finishing onboarding lands on Ruang Tonton with chosen mode & interests applied",
+      "ok": true
+    },
+    {
+      "group": "Ruang Tonton — real video playback & controls",
+      "name": "the current video is a real <video> that autoplays muted and has metadata overlays",
+      "ok": true
+    },
+    {
+      "group": "Ruang Tonton — real video playback & controls",
+      "name": "unmute/mute switches the actual video.muted flag and button label",
+      "ok": true
+    },
+    {
+      "group": "Ruang Tonton — real video playback & controls",
+      "name": "single tap pauses, second tap resumes (delayed to avoid double-tap conflict)",
+      "ok": true
+    },
+    {
+      "group": "Ruang Tonton — real video playback & controls",
+      "name": "double tap likes the video, fires the heart burst, and updates the like counter",
+      "ok": true
+    },
+    {
+      "group": "Ruang Tonton — real video playback & controls",
+      "name": "like button toggles off and back on",
+      "ok": true
+    },
+    {
+      "group": "Ruang Tonton — real video playback & controls",
+      "name": "follow badge in the stage unfollows/follows the current creator with a toast",
+      "ok": true
+    },
+    {
+      "group": "Ruang Tonton — real video playback & controls",
+      "name": "ArrowDown advances to the next video and playback moves with it",
+      "ok": true
+    },
+    {
+      "group": "Ruang Tonton — real video playback & controls",
+      "name": "ArrowUp returns to the previous video",
+      "ok": true
+    },
+    {
+      "group": "Transparent algorithm — modes, tabs, interests & Why panel",
+      "name": "“Kenapa ini?” panel explains the Kejutkan Aku ranking with visible factors",
+      "ok": true
+    },
+    {
+      "group": "Transparent algorithm — modes, tabs, interests & Why panel",
+      "name": "switching to Mode Santai resets to video 01 and rewrites the explanation",
+      "ok": true
+    },
+    {
+      "group": "Transparent algorithm — modes, tabs, interests & Why panel",
+      "name": "following tab only contains videos from followed creators",
+      "ok": true
+    },
+    {
+      "group": "Transparent algorithm — modes, tabs, interests & Why panel",
+      "name": "challenge tab shows the 6 #SenjaBercerita entries with a challenge chip",
+      "ok": true
+    },
+    {
+      "group": "Transparent algorithm — modes, tabs, interests & Why panel",
+      "name": "Untukmu restores 26 videos and the queue panel offers jump-to-video",
+      "ok": true
+    },
+    {
+      "group": "Transparent algorithm — modes, tabs, interests & Why panel",
+      "name": "interest chips update the Why panel immediately",
+      "ok": true
+    },
+    {
+      "group": "Transparent algorithm — modes, tabs, interests & Why panel",
+      "name": "Autoplay switch pauses playback and reports hemat mode; tap still plays once",
+      "ok": true
+    },
+    {
+      "group": "Comments, bookmark & share sheet",
+      "name": "comment composer adds a comment, updates counters, and comment likes work",
+      "ok": true
+    },
+    {
+      "group": "Comments, bookmark & share sheet",
+      "name": "bookmark toggles with collection labels and toast",
+      "ok": true
+    },
+    {
+      "group": "Comments, bookmark & share sheet",
+      "name": "share sheet builds the real /v/<id> link, copies it, and offers share targets",
+      "ok": true
+    },
+    {
+      "group": "Healthy pause — Jeda Sebentar after 6 videos",
+      "name": "6th advance opens the break dialog and pauses playback",
+      "ok": true
+    },
+    {
+      "group": "Healthy pause — Jeda Sebentar after 6 videos",
+      "name": "“Ambil jeda” blocks playback behind a calm overlay; “Lanjutkan arus” resumes",
+      "ok": true
+    },
+    {
+      "group": "Healthy pause — Jeda Sebentar after 6 videos",
+      "name": "“Lanjut 6 video lagi” closes the dialog and resets the rhythm counter",
+      "ok": true
+    },
+    {
+      "group": "Healthy pause — Jeda Sebentar after 6 videos",
+      "name": "turning Jeda Sebentar off skips further reminders",
+      "ok": true
+    },
+    {
+      "group": "Jelajah — search, filters, hashtags & opening a video",
+      "name": "Discover lists all 26 videos, trending chips fill the search, categories and hashtags filter",
+      "ok": true
+    },
+    {
+      "group": "Jelajah — search, filters, hashtags & opening a video",
+      "name": "live search finds videos and people; empty state can be reset",
+      "ok": true
+    },
+    {
+      "group": "Jelajah — search, filters, hashtags & opening a video",
+      "name": "clicking a Discover tile opens that exact video in Ruang Tonton and plays it",
+      "ok": true
+    },
+    {
+      "group": "Kreator — directory, creator sheet & following",
+      "name": "creator directory renders 12 cards; follow toggle updates card state and summary count",
+      "ok": true
+    },
+    {
+      "group": "Kreator — directory, creator sheet & following",
+      "name": "creator sheet shows bio, stats and their videos; opening a video closes it and plays that clip",
+      "ok": true
+    },
+    {
+      "group": "Kreator — directory, creator sheet & following",
+      "name": "creator sheet also opens from the stage avatar and closes with the X button",
+      "ok": true
+    },
+    {
+      "group": "Kreator — directory, creator sheet & following",
+      "name": "unfollowing from the creator sheet removes that creator's videos from Mengikuti",
+      "ok": true
+    },
+    {
+      "group": "Tantangan & Create Studio — demo clip + real device upload",
+      "name": "challenge section lists 6 entries, stats, and its CTA opens Create Studio with the challenge switch on",
+      "ok": true
+    },
+    {
+      "group": "Tantangan & Create Studio — demo clip + real device upload",
+      "name": "demo clip v4 + caption + tag + category publishes into the challenge feed and plays first",
+      "ok": true
+    },
+    {
+      "group": "Tantangan & Create Studio — demo clip + real device upload",
+      "name": "the new challenge entry appears in the Tantangan section grid (7 cards)",
+      "ok": true
+    },
+    {
+      "group": "Tantangan & Create Studio — demo clip + real device upload",
+      "name": "device upload: choosing an MP4 shows a local preview, publishes a blob: video and plays it",
+      "ok": true
+    },
+    {
+      "group": "Pertumbuhan — referral, calculator, data export & reset",
+      "name": "referral card shows a generated code; copying the invite link yields a full ?ref= URL",
+      "ok": true
+    },
+    {
+      "group": "Pertumbuhan — referral, calculator, data export & reset",
+      "name": "creator earnings calculator follows the published formula",
+      "ok": true
+    },
+    {
+      "group": "Pertumbuhan — referral, calculator, data export & reset",
+      "name": "“Ekspor data” downloads a JSON file with the session preferences & actions",
+      "ok": true
+    },
+    {
+      "group": "Pertumbuhan — referral, calculator, data export & reset",
+      "name": "“Reset preferensi” clears localStorage, reloads, and onboarding appears again",
+      "ok": true
+    },
+    {
+      "group": "Session console health (desktop)",
+      "name": "no console errors or uncaught page errors across the whole desktop journey",
+      "ok": true
+    },
+    {
+      "group": "Share landing (/v/v1), deep link and referral link",
+      "name": "public share page /v/v1 renders video metadata, related clips and a CTA back into ARUS",
+      "ok": true
+    },
+    {
+      "group": "Share landing (/v/v1), deep link and referral link",
+      "name": "CTA opens the app, onboarding greets the visitor, and the shared video is current after skipping",
+      "ok": true
+    },
+    {
+      "group": "Share landing (/v/v1), deep link and referral link",
+      "name": "an invalid /v/ URL returns 404",
+      "ok": true
+    },
+    {
+      "group": "Share landing (/v/v1), deep link and referral link",
+      "name": "?ref=ARUS-TEST is captured, shown on onboarding step 3, persisted, and surfaced in Growth",
+      "ok": true
+    },
+    {
+      "group": "Share landing (/v/v1), deep link and referral link",
+      "name": "no console errors on the share landing or referral journeys",
+      "ok": true
+    },
+    {
+      "group": "Mobile 390×844 — responsive layout & touch playback",
+      "name": "onboarding fits the 390px viewport and can be skipped",
+      "ok": true
+    },
+    {
+      "group": "Mobile 390×844 — responsive layout & touch playback",
+      "name": "hero and page have no horizontal overflow on mobile; burger menu navigates",
+      "ok": true
+    },
+    {
+      "group": "Mobile 390×844 — responsive layout & touch playback",
+      "name": "mobile footer fits: no horizontal overflow at the bottom of the page",
+      "ok": true
+    },
+    {
+      "group": "Mobile 390×844 — responsive layout & touch playback",
+      "name": "mobile theater plays, double-tap likes, single tap pauses, next button advances",
+      "ok": true
+    },
+    {
+      "group": "Mobile 390×844 — responsive layout & touch playback",
+      "name": "mobile no console errors or uncaught page errors",
+      "ok": true
+    }
+  ]
+}
